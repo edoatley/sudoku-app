@@ -24,7 +24,7 @@
     "@mui/icons-material": "^9.4.0",
     "@mui/material": "^9.4.0",
     "aws-amplify": "^6.20.0",
-    "firebase": "^12.19.0",
+    "firebase": "^13.5.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-markdown": "^10.1.0",
